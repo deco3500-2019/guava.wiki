@@ -1,4 +1,4 @@
-# Team Guava Concept Proposal
+# 1.0 Team Guava Concept Proposal
 ## 1.1 Introduction
 <p align="justify">
 Conventional language learning is not a one size fits all approach that allows anyone to approach the subject matter easily; Guava believes this opens the door to explore two major factors that affect language learners’ approach to language, their motivation to do so, [1] and the environment in which they learn [2].
