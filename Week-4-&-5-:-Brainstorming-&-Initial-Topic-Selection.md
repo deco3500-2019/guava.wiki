@@ -50,7 +50,7 @@ Some of the topics the team was interested in included:
    * Having some kind of mobile phone/AR device app to manipulate how words are seen
    * Could either help people with dyslexia to read or piece together words
    * Or, could help people without dyslexia understand what it is like, and possibly give ways to help people with dyslexia
-   * I used to help my friend with dyslexia in primary school where she had a book of confusing sentences/words to practice and process. This could be an opportunity to explore an accessible option where parents/teachers could track progress  
+   * A team member used to help their friend with dyslexia in primary school where she had a book of confusing sentences/words to practice and process. This could be an opportunity to explore an accessible option where parents/teachers could track progress  
 </p>
 
 
