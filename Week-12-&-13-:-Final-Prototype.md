@@ -73,7 +73,9 @@ We imagine the way the system would actually be used would be having all of it o
 ### 5.0 Augmented Reality Ingredient Display
 
 * Ingredients themselves intended to be cheap, easily available ones
-* Ingredients (or their associated QR codes) scanned through a prepared phone, users match the right ingredient to the recipe before proceeding with the step 
+* Ingredients (or their associated QR codes) scanned through a prepared phone
+* Name of ingredient is displayed in text (in the new language) above the scanned item
+* Users match the right ingredient to the recipe before proceeding with the step 
 
 <p align="justify">
 Final ingredients included Iced tea, grass jelly, coconut jelly, water
