@@ -40,7 +40,7 @@ With our goal being to understand what the standard experience of approaching an
   * Did you find that you were more comfortable approaching people who spoke the language you learned?
 
 ### 1.3 Questions Relevant to Interviewee Experience in Cooking
-Cooking stuff:
+Questions related to cooking, in order to identify further similar experience compared to the ones explored in the concept proposal:
 * Were you interested in cooking recipes of the culture that speaks the language? 
 * Were you interested in the culture or more just the language? 
 * What is your favourite food from the country where the language is spoken 
