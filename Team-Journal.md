@@ -2,7 +2,7 @@
 This page is a transcription of notes made by various team members during workshops, describing some of the discussions that took place. There aren’t notes for every week… and not  all our discussions were completely recorded either, but it was useful to keep track over what we went over… we would frequently find some new aspect or direction to go in, and it was useful to know what every team member was thinking about throughout the process. The downside to this was that we often didn’t push for final decisions on things on our own.
 </p>
 
-# Week 7 & 8
+# Week 6, 7 & 8
 
 * Common among every language are descriptions of food
 * Eating is universal, so it makes it easier to communicate words through it
