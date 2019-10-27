@@ -77,6 +77,7 @@ We imagine the way the system would actually be used would be having all of it o
 
 <p align="justify">
 Final ingredients included Iced tea, grass jelly, coconut jelly, water
+
 * Chosen because they did not require heat or sharp utensils
 * Readily available, didn’t require long wait times and / overseas delivery
 * Similar to local recipe without needing preptime / overnight processes
