@@ -58,6 +58,8 @@ In the event we managed to find any language instructors, the following were som
 </p>
 
 # 2.0 Interview Analysis
+<p align="justify">Having completed our interviews, the following consists of what was learned from them.</p>
+
 <p align="justify">
 Note: L1 Denotes the learners first language, L2 denotes their non-native learned language. A learner can have multiple L2’s as a result. To prevent from identifying the users, their names have been anonymised.
 </p>
