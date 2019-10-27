@@ -15,3 +15,4 @@
 
 [Team Journal](https://github.com/deco3500-2019/guava/wiki/Team-Journal)
 
+[Design Process Overview](https://github.com/deco3500-2019/guava/wiki/Design-Process-Overview)
