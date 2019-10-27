@@ -43,6 +43,33 @@ The prototypes main draw, as for this prototype, users learn more words by looki
    * Words broken down on cards as spoken by a native speaker
 
 ### 3.0 Responses
+<p align="justify">
+User testing was completed with the cue cards assisted prototype. The users were provided with the deck of cue-cards and the learning interface where they tested learning one sentence in Malay. These users had backgrounds in learning languages before either individually through apps like Duolingo or through courses offered in school or university. 
+Aims of user testing: 
+* Understanding the user’s learning process
+* Testing whether the focus pronunciation was preferable to existing systems
+* Failing fast: finding the problems and gaps quickly (low fidelity) to get the best feedback for the final prototype
+</p>
+
+<p align="justify">
+Insights: 
+
+* Users thought there was something wrong when they couldn’t see the “Play” button for the next word after attempting the previous word once.
+* Users all agreed that having the interface on a tablet would be better, as they would not risk having a laptop so close to their “food” and use the tablet when looking up recipes in their daily life.
+* Users liked having to repeat the words separately but said having feedback from the system would be more useful. Their suggestions are below:
+   * A coloured rating system like maybe red, yellow and green, or aiming to “fill” all the lights up.
+   * Record the user’s utterance so they can listen back to it, or rate how similar it is to a native speaker. 
+</p>
+
+<p align="justify">
+
+Improvements made: 
+
+* Introduced the LED Feedback mechanism according to the user’s feedback.
+* Added more information about the language in a “Fun Fact” format above the sentence activity.
+* Swapped out the cue cards for real life ingredients and AR to view the names for the ingredients in Malay.
+</p>
+
 * Many users wanted immediate feedback from the system, confirming their use of it and success with it
 * Some users wanted exact feedback, with percentage values for correctness
    * Quite unfeasible…
@@ -50,7 +77,7 @@ The prototypes main draw, as for this prototype, users learn more words by looki
    * What if words were partially correct?
    * What about accents? Does system have to recognise only specific people?
 * Breakdowns were well liked, should be integrated into final prototype.
-* Images caused some confusion
+* Images caused some confusion, actual ingredients can sidestep this issue.
 * No tangible outcome at the end means that there's not much reward to the process, so while novel interactions happen, it's more dificult to build the association
    * Especially true given images were drawn so some were difficult to interpret
 
