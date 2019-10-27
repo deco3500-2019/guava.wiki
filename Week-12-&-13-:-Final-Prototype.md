@@ -74,3 +74,14 @@ We imagine the way the system would actually be used would be having all of it o
 
 * Ingredients themselves intended to be cheap, easily available ones
 * Ingredients (or their associated QR codes) scanned through a prepared phone, users match the right ingredient to the recipe before proceeding with the step 
+
+<p align="justify">
+Final ingredients included Iced tea, grass jelly, coconut jelly, water
+* Chosen because they did not require heat or sharp utensils
+* Readily available, didn’t require long wait times and / overseas delivery
+* Similar to local recipe without needing preptime / overnight processes
+* Recipe variant being one that requires ten minutes at most to complete, to keep the session short and interesting (the 
+* team believes that sustaining interest can be troublesome if something is too complex and the learner feels like they hit a brick wall)
+* “Slapped together” recipes are very popular in Malaysian culture, ingredients one wouldnt expect to go together are often mixed to provide a refreshing escape from the heat and humidity
+</p>
+
