@@ -11,5 +11,7 @@
 
 [Week 10 & 11 : Cue Card Assisted Prototype User Testing Responses](https://github.com/deco3500-2019/guava/wiki/Week-10-&-11-:-Cue-Card-Assisted-Prototype---User-Testing-Responses)
 
+[Week 12 & 13 : Final Prototype](https://github.com/deco3500-2019/guava/wiki/Week-12-&-13-:-Final-Prototype)
+
 [Team Journal](https://github.com/deco3500-2019/guava/wiki/Team-Journal)
 
